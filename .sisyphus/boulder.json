@@ -1,0 +1,32 @@
+{
+  "active_plan": "C:\\Users\\dongwoo\\Desktop\\notion\\json\\.sisyphus\\plans\\json-parser-benchmark.md",
+  "started_at": "2026-03-25T16:34:35.210Z",
+  "session_ids": [
+    "ses_2da31e15effe0Wz1skGWsqKArn",
+    "ses_2da2585fbffesDVMJhIeqxUwLj",
+    "ses_2da23b2a3ffeUPrLWJYthQfpFT",
+    "ses_2da23cdceffePAEvNOE8accs2k",
+    "ses_2da238e64ffeivG6yktbkCfKxe",
+    "ses_2da2213c6ffey11uH8lOW3coo6",
+    "ses_2da200456ffe1g0k5wRjKGWT7t",
+    "ses_2da1b3737ffe0qFg8iWgi8831p",
+    "ses_2da194358ffecq31kgGaa54egJ",
+    "ses_2da16e1beffe2usHMu6IReCtuJ",
+    "ses_2da14ef81ffeNlzKHQqozTgCia",
+    "ses_2da12579dffeZ72Af4mQd6XIB2",
+    "ses_2da0cb431ffe44u4BNXABbSjBM"
+  ],
+  "plan_name": "json-parser-benchmark",
+  "agent": "atlas",
+  "task_sessions": {
+    "todo:1": {
+      "task_key": "todo:1",
+      "task_label": "1",
+      "task_title": "Maven 프로젝트 생성 (pom.xml)",
+      "session_id": "ses_2da0cb431ffe44u4BNXABbSjBM",
+      "agent": "Sisyphus-Junior",
+      "category": "writing",
+      "updated_at": "2026-03-25T17:04:26.764Z"
+    }
+  }
+}
